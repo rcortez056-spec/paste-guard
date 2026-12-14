@@ -1,0 +1,14 @@
+{
+  "name": "paste-guard",
+  "version": "1.0.0",
+  "description": "Find secrets and personal data in text before you paste it. One file, no dependencies, nothing leaves the browser.",
+  "main": "examples/paste-guard.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "private": false
+}

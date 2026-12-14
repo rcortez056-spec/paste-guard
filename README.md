@@ -14,7 +14,7 @@ paste-guard is the thirty seconds before the paste.
 
 ## Use it
 
-**The page.** Open `examples/index.html` in a browser. No build step, no install. Click "Load sample" to see every kind of finding on made-up data.
+**The page.** Live: https://paste-guard-navy.vercel.app/ or open `examples/index.html` in a browser. No build step, no install. Click "Load sample" to see every kind of finding on made-up data.
 
 **The library.** One file, no dependencies, runs in a browser or in Node 18+.
 

@@ -78,6 +78,7 @@ The first version of the email and URL-password patterns had unbounded runs in t
 - **US-centric for personal data.** Phone and Social Security formats are US only. Cards are checked by checksum, so most card brands work, but nothing else international is covered.
 - **All-letter passwords in assignments are missed on purpose.** `password=correcthorsebattery` has no digit or symbol, and treating every plain word as a password flags variable names constantly.
 - **It does flag some harmless things.** Test cards like `4111 1111 1111 1111`, the AWS documentation example key, and variable values like `token_v2_beta` will light up. The "Redact" checkbox lets you keep one.
+- **A second scan can find something new.** Redacting a secret changes what sits next to the text around it, so a match that was hidden by its neighbour (a Social Security number touching a dash, for example) can appear on a rescan. It showed up in about 2% of 20,000 random junk inputs, never in normal text, so rescan the redacted copy if it matters.
 - **Redacting a copy does not un-leak the original.** If a real key was already pasted somewhere, rotate it.
 - **It does not watch your clipboard.** You paste into the page. There is no browser extension and nothing intercepts a paste into other sites.
 - **It runs on the main thread.** Tested to around 120 KB of hostile input in under two seconds. It has not been benchmarked on multi-megabyte pastes.

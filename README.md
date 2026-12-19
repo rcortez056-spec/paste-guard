@@ -62,7 +62,7 @@ That statement covers the page as served from this repo. If you copy the library
 npm test
 ```
 
-31 tests on Node's built-in test runner, run in CI on Node 18, 20 and 22. They cover every detector, the placeholder and checksum rules, overlap handling, offsets after emoji, redaction round trips (redacted text scans clean), and a pathological-input check.
+32 tests on Node's built-in test runner, run in CI on Node 18, 20 and 22. They cover every detector, the placeholder and checksum rules, overlap handling, offsets after emoji, redaction round trips (redacted text scans clean), and a pathological-input check.
 
 The test keys are fake and built from pieces at run time (`test/fixtures.js`), so no complete key-shaped string sits in this repo. GitHub's push protection would, correctly, block one.
 
